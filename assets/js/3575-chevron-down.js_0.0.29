@@ -1,0 +1,8 @@
+/*
+ * chevron-down (feather-icons/chevron-down@0.0.29)
+ *
+ * Learn More: https://www.framer.com/asset-urls
+ */
+
+export * from "/assets/js/3562-chevron-down.js"
+export { default } from "/assets/js/3562-chevron-down.js"
